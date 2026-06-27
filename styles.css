@@ -859,6 +859,10 @@ body {
         font-size: 14px;
     }
     
+    .container {
+        padding: 0 16px; /* More horizontal space for mobile content */
+    }
+
     .navbar {
         padding: 12px 0;
     }
@@ -876,11 +880,15 @@ body {
     }
     
     .hero-section, .smartex-section, .gift-section, .form-section {
-        padding: 48px 0; /* Reduce padding on mobile */
+        padding: 40px 0; /* Tighten sections on mobile */
     }
 
     .hero-title {
         font-size: 2.2rem;
+    }
+
+    .smartex-title, .section-title {
+        font-size: 1.8rem; /* Scale down titles on mobile */
     }
 
     /* Prevent floating badge overflow on small screens */
@@ -899,12 +907,21 @@ body {
         bottom: 5%;
     }
     
+    .gift-grid {
+        grid-template-columns: 1fr; /* Stack gift cards on tablets and mobiles for better readability */
+        gap: 16px;
+    }
+
+    .gift-card {
+        padding: 24px 16px; /* Slightly tighter padding for cards on mobile */
+    }
+    
     .form-container {
-        padding: 24px;
+        padding: 24px 16px;
     }
     
     .form-box {
-        padding: 20px;
+        padding: 20px 16px;
     }
     
     .input-row {
@@ -920,19 +937,36 @@ body {
     .partners-logos {
         gap: 30px;
     }
+
+    .partner-logo {
+        font-size: 1.15rem;
+    }
+    
+    .partner-logo i {
+        font-size: 1.5rem;
+    }
 }
 
 @media (max-width: 480px) {
-    .gift-grid {
-        grid-template-columns: 1fr;
+    .hero-title {
+        font-size: 1.85rem; /* Even smaller font size for very small phones */
     }
-    
+
     .hero-cta-group {
         flex-direction: column;
         width: 100%;
+        gap: 12px;
     }
     
     .hero-cta-group .btn {
         width: 100%;
+    }
+
+    .form-container {
+        padding: 16px 12px;
+    }
+    
+    .form-box {
+        padding: 16px 12px;
     }
 }
