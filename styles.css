@@ -862,9 +862,41 @@ body {
     .navbar {
         padding: 12px 0;
     }
+
+    .nav-contact span {
+        display: none; /* Hide text on mobile navbar button */
+    }
+
+    .nav-contact .btn {
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border-radius: 50%;
+        font-size: 1.2rem;
+    }
     
+    .hero-section, .smartex-section, .gift-section, .form-section {
+        padding: 48px 0; /* Reduce padding on mobile */
+    }
+
     .hero-title {
         font-size: 2.2rem;
+    }
+
+    /* Prevent floating badge overflow on small screens */
+    .floating-badge {
+        font-size: 0.75rem;
+        padding: 6px 12px;
+    }
+    
+    .badge-1 {
+        left: 10px;
+        top: 5%;
+    }
+    
+    .badge-2 {
+        right: 10px;
+        bottom: 5%;
     }
     
     .form-container {
@@ -877,7 +909,7 @@ body {
     
     .input-row {
         grid-template-columns: 1fr;
-        gap: 0;
+        gap: 16px; /* Space inputs vertically on mobile */
     }
     
     .footer-grid {
